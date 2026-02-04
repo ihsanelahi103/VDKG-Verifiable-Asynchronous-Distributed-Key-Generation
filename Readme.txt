@@ -19,11 +19,17 @@ This document provides step-by-step instructions to run the VDKG implementation.
 unzip VDKG_Code.zip
 cd VDKG_Code
 
+run=> pip install -r requirements.txt
+
 # 2. Run tests (verify it works)
 python main.py --run-tests
 
 # 3. Run experiment
 python main.py --run-single 4
+
+python main.py --run-single 4      # Shows ALL metrics
+python main.py --run-single 16     # Larger scale
+python main.py --run-detailed      # Full benchmark table
 ```
 
 **No pip install needed!** Pure Python, zero dependencies.
@@ -126,3 +132,4 @@ Questions? Check these files:
 - `CURVE_SUPPORT.md` - Cryptography details
 
 Or run: `python main.py --help`
+
