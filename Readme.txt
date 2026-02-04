@@ -2,18 +2,6 @@
 
 ## Quick Start Guide
 
-This document provides step-by-step instructions to run the VDKG implementation.
-
----
-
-## Prerequisites
-
-### System Requirements
-- **Python:** 3.11 or higher
-- **Operating System:** Linux, macOS, or Windows
-- **RAM:** Minimum 2GB (4GB+ recommended for n=128)
-- **Storage:** ~100MB free space
-
 ```bash
 # 1. Extract
 unzip VDKG_Code.zip
@@ -38,7 +26,6 @@ python main.py --run-detailed      # Full benchmark table
 
 - Python 3.8 or higher
 - Any OS (Linux/Mac/Windows)
-- 2GB RAM minimum
 
 ## All Commands
 
@@ -132,4 +119,5 @@ Questions? Check these files:
 - `CURVE_SUPPORT.md` - Cryptography details
 
 Or run: `python main.py --help`
+
 
